@@ -1,0 +1,9 @@
+/* Loaded inside the embedded Ministry Forms (contact, school board, Sight a Knight). */
+@font-face { font-family: Montserrat; font-weight: 300; src: url(fonts/montserrat-light.woff2) format("woff2"); }
+@font-face { font-family: Montserrat; font-weight: 600 700; src: url(fonts/montserrat-semibold.woff2) format("woff2"); }
+@font-face { font-family: Montserrat; font-weight: 800 900; src: url(fonts/montserrat-black.woff2) format("woff2"); }
+body, input, textarea, select, button, label { font-family: Montserrat, "Helvetica Neue", Arial, sans-serif !important; }
+h1, h2, h3, h4, h5, h6, p, label span { font-family: Montserrat, "Helvetica Neue", Arial, sans-serif !important; }
+h1, h2, h3 { color: #161740 !important; font-weight: 900 !important; }
+button[type=submit], .sites-button { border-radius: 6px !important; background: #161740 !important; border-color: #161740 !important; color: #fff !important; font-weight: 600 !important; }
+button[type=submit]:hover, .sites-button:hover { background: #bd0423 !important; border-color: #bd0423 !important; }

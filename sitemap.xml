@@ -1,56 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ccanormal.org/</loc></url>
-  <url><loc>https://ccanormal.org/about-us/</loc></url>
-  <url><loc>https://ccanormal.org/athletics/</loc></url>
-  <url><loc>https://ccanormal.org/athletics/2019-athletic-agreement-form-application/</loc></url>
-  <url><loc>https://ccanormal.org/author/admin/</loc></url>
-  <url><loc>https://ccanormal.org/back-to-school/</loc></url>
-  <url><loc>https://ccanormal.org/category/devotions/</loc></url>
-  <url><loc>https://ccanormal.org/category/homepage/</loc></url>
-  <url><loc>https://ccanormal.org/chapel/</loc></url>
-  <url><loc>https://ccanormal.org/connect/</loc></url>
-  <url><loc>https://ccanormal.org/contact/</loc></url>
-  <url><loc>https://ccanormal.org/core-values/</loc></url>
-  <url><loc>https://ccanormal.org/corporate-partnerships/</loc></url>
-  <url><loc>https://ccanormal.org/curriculum/</loc></url>
-  <url><loc>https://ccanormal.org/devotional/</loc></url>
-  <url><loc>https://ccanormal.org/donation-opportunities/</loc></url>
-  <url><loc>https://ccanormal.org/employment/</loc></url>
-  <url><loc>https://ccanormal.org/enrollment/</loc></url>
-  <url><loc>https://ccanormal.org/events/daily-each-3-days/</loc></url>
-  <url><loc>https://ccanormal.org/events/monthly-on-27th/</loc></url>
-  <url><loc>https://ccanormal.org/events/one-time-multiple-day-event/</loc></url>
-  <url><loc>https://ccanormal.org/events/weekly-on-mondays/</loc></url>
-  <url><loc>https://ccanormal.org/events/yearly-on-august-20th-and-21st/</loc></url>
-  <url><loc>https://ccanormal.org/faculty-staff/</loc></url>
-  <url><loc>https://ccanormal.org/fine-arts/</loc></url>
-  <url><loc>https://ccanormal.org/footer/</loc></url>
-  <url><loc>https://ccanormal.org/friday/</loc></url>
-  <url><loc>https://ccanormal.org/giving-opportunities/</loc></url>
-  <url><loc>https://ccanormal.org/lunch/</loc></url>
-  <url><loc>https://ccanormal.org/make-a-payment/</loc></url>
-  <url><loc>https://ccanormal.org/mini-term/</loc></url>
-  <url><loc>https://ccanormal.org/monday/</loc></url>
-  <url><loc>https://ccanormal.org/newletters/</loc></url>
-  <url><loc>https://ccanormal.org/off-to-a-great-start/</loc></url>
-  <url><loc>https://ccanormal.org/our-story/</loc></url>
-  <url><loc>https://ccanormal.org/pto/</loc></url>
-  <url><loc>https://ccanormal.org/renweb-assistance/</loc></url>
-  <url><loc>https://ccanormal.org/renweb/</loc></url>
-  <url><loc>https://ccanormal.org/saturday/</loc></url>
-  <url><loc>https://ccanormal.org/school-board/</loc></url>
-  <url><loc>https://ccanormal.org/sermons/christ-exalted/</loc></url>
-  <url><loc>https://ccanormal.org/sermons/salvation-to-the-uttermost/</loc></url>
-  <url><loc>https://ccanormal.org/sermons/the-eternal-name/</loc></url>
-  <url><loc>https://ccanormal.org/sermons/the-peoples-christ/</loc></url>
-  <url><loc>https://ccanormal.org/sight-a-knight/</loc></url>
-  <url><loc>https://ccanormal.org/thursday/</loc></url>
-  <url><loc>https://ccanormal.org/tuesday/</loc></url>
-  <url><loc>https://ccanormal.org/tuition-assistance/</loc></url>
-  <url><loc>https://ccanormal.org/tuition/</loc></url>
-  <url><loc>https://ccanormal.org/upcoming-events/</loc></url>
-  <url><loc>https://ccanormal.org/visual-arts/</loc></url>
-  <url><loc>https://ccanormal.org/wednesday/</loc></url>
-  <url><loc>https://ccanormal.org/worship/</loc></url>
+<url><loc>https://ccanormal.org/</loc></url>
+<url><loc>https://ccanormal.org/about-us/</loc></url>
+<url><loc>https://ccanormal.org/athletics/</loc></url>
+<url><loc>https://ccanormal.org/athletics/2019-athletic-agreement-form-application/</loc></url>
+<url><loc>https://ccanormal.org/back-to-school/</loc></url>
+<url><loc>https://ccanormal.org/chapel/</loc></url>
+<url><loc>https://ccanormal.org/connect/</loc></url>
+<url><loc>https://ccanormal.org/contact/</loc></url>
+<url><loc>https://ccanormal.org/core-values/</loc></url>
+<url><loc>https://ccanormal.org/corporate-partnerships/</loc></url>
+<url><loc>https://ccanormal.org/curriculum/</loc></url>
+<url><loc>https://ccanormal.org/devotional/</loc></url>
+<url><loc>https://ccanormal.org/donation-opportunities/</loc></url>
+<url><loc>https://ccanormal.org/employment/</loc></url>
+<url><loc>https://ccanormal.org/enrollment/</loc></url>
+<url><loc>https://ccanormal.org/faculty-staff/</loc></url>
+<url><loc>https://ccanormal.org/fine-arts/</loc></url>
+<url><loc>https://ccanormal.org/giving-opportunities/</loc></url>
+<url><loc>https://ccanormal.org/lunch/</loc></url>
+<url><loc>https://ccanormal.org/make-a-payment/</loc></url>
+<url><loc>https://ccanormal.org/mini-term/</loc></url>
+<url><loc>https://ccanormal.org/newletters/</loc></url>
+<url><loc>https://ccanormal.org/our-story/</loc></url>
+<url><loc>https://ccanormal.org/pto/</loc></url>
+<url><loc>https://ccanormal.org/renweb-assistance/</loc></url>
+<url><loc>https://ccanormal.org/renweb/</loc></url>
+<url><loc>https://ccanormal.org/school-board/</loc></url>
+<url><loc>https://ccanormal.org/sight-a-knight/</loc></url>
+<url><loc>https://ccanormal.org/tuition-assistance/</loc></url>
+<url><loc>https://ccanormal.org/tuition/</loc></url>
+<url><loc>https://ccanormal.org/upcoming-events/</loc></url>
+<url><loc>https://ccanormal.org/visual-arts/</loc></url>
+<url><loc>https://ccanormal.org/worship/</loc></url>
 </urlset>
